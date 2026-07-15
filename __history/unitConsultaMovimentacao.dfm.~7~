@@ -1,0 +1,17 @@
+object formConsultaMovimentacao: TformConsultaMovimentacao
+  Left = 633
+  Top = 270
+  BorderIcons = [biSystemMenu]
+  BorderStyle = bsSingle
+  Caption = 'Consulta de Movimenta'#231#245'es'
+  ClientHeight = 448
+  ClientWidth = 672
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -12
+  Font.Name = 'Segoe UI'
+  Font.Style = []
+  Position = poScreenCenter
+  TextHeight = 15
+end

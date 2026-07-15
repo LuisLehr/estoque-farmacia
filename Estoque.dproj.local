@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2026/06/20 14:20:20.000.725,=C:\Users\Luis\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/07/05 09:35:50.000.168,=C:\Users\Luis\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/07/05 09:36:30.000.236,C:\Users\Luis\Desktop\Estoque Farmacia\unitPrincipal.dfm=C:\Users\Luis\Documents\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>2026/07/05 09:36:30.000.236,C:\Users\Luis\Desktop\Estoque Farmacia\unitPrincipal.pas=C:\Users\Luis\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/07/05 09:36:34.000.944,C:\Users\Luis\Desktop\Estoque Farmacia\Estoque.dproj=C:\Users\Luis\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>2026/07/05 09:38:52.000.839,=C:\Users\Luis\Desktop\Estoque Farmacia\Unit1.pas</Transaction>
+    <Transaction>2026/07/05 09:39:43.000.637,C:\Users\Luis\Desktop\Estoque Farmacia\unitCadastroProdutos.pas=C:\Users\Luis\Desktop\Estoque Farmacia\Unit1.pas</Transaction>
+    <Transaction>2026/07/05 09:39:43.000.637,C:\Users\Luis\Desktop\Estoque Farmacia\unitCadastroProdutos.dfm=C:\Users\Luis\Desktop\Estoque Farmacia\Unit1.dfm</Transaction>
+    <Transaction>2026/07/05 09:40:05.000.321,=C:\Users\Luis\Desktop\Estoque Farmacia\Unit1.pas</Transaction>
+    <Transaction>2026/07/05 09:40:17.000.886,C:\Users\Luis\Desktop\Estoque Farmacia\unitCadastroMovimentacao.pas=C:\Users\Luis\Desktop\Estoque Farmacia\Unit1.pas</Transaction>
+    <Transaction>2026/07/05 09:40:17.000.886,C:\Users\Luis\Desktop\Estoque Farmacia\unitCadastroMovimentacao.dfm=C:\Users\Luis\Desktop\Estoque Farmacia\Unit1.dfm</Transaction>
+    <Transaction>2026/07/05 09:40:58.000.416,=C:\Users\Luis\Desktop\Estoque Farmacia\Unit1.pas</Transaction>
+    <Transaction>2026/07/05 09:41:21.000.209,C:\Users\Luis\Desktop\Estoque Farmacia\unitConsultaMovimentacao.dfm=C:\Users\Luis\Desktop\Estoque Farmacia\Unit1.dfm</Transaction>
+    <Transaction>2026/07/05 09:41:21.000.209,C:\Users\Luis\Desktop\Estoque Farmacia\unitConsultaMovimentacao.pas=C:\Users\Luis\Desktop\Estoque Farmacia\Unit1.pas</Transaction>
+    <Transaction>2026/07/05 09:42:10.000.592,=C:\Users\Luis\Desktop\Estoque Farmacia\Unit1.pas</Transaction>
+    <Transaction>2026/07/05 09:42:18.000.121,C:\Users\Luis\Desktop\Estoque Farmacia\unitDM.dfm=C:\Users\Luis\Desktop\Estoque Farmacia\Unit1.dfm</Transaction>
+    <Transaction>2026/07/05 09:42:18.000.121,C:\Users\Luis\Desktop\Estoque Farmacia\unitDM.pas=C:\Users\Luis\Desktop\Estoque Farmacia\Unit1.pas</Transaction>
+  </Transactions>
+</BorlandProject>
